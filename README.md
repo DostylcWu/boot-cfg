@@ -1,0 +1,2 @@
+# boot-cfg
+runtime endpoint
